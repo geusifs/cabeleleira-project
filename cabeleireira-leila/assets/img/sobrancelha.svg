@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Olho com sobrancelha desenhada">
+<rect width="400" height="300" fill="#FFE4EF"/>
+<circle cx="60" cy="50" r="90" fill="#FFD6E8"/>
+<circle cx="350" cy="270" r="95" fill="#FFC2DD"/>
+<path d="M85 118 C 140 55, 260 50, 322 105" stroke="#4A0F2E" stroke-width="20" stroke-linecap="round" fill="none"/>
+<path d="M70 190 C 130 120, 270 120, 330 190 C 270 255, 130 255, 70 190Z" fill="#fff" stroke="#B0145E" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="200" cy="190" r="42" fill="#F0338D"/>
+<circle cx="200" cy="190" r="19" fill="#4A0F2E"/>
+<circle cx="214" cy="176" r="8" fill="#fff"/>
+<g fill="#F0338D"><g transform="translate(345 60)"><path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z"/></g><g transform="translate(55 255) scale(.7)"><path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z"/></g></g>
+</svg>

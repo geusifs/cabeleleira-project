@@ -1,0 +1,245 @@
+/* ============ Cabeleireira Leila ============ */
+:root {
+  --rosa-choque: #F0338D;
+  --rosa: #FF5FA8;
+  --rosa-medio: #FF8FC0;
+  --rosa-claro: #FFD6E8;
+  --rosa-nevoa: #FFF0F6;
+  --vinho: #4A0F2E;
+  --vinho-suave: #7A3A5C;
+  --branco: #fff;
+  --erro: #B3123F;
+  --sucesso: #0F7A4B;
+
+  --fonte-titulo: "Fraunces", Georgia, "Times New Roman", serif;
+  --fonte-texto: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --raio-p: 12px;
+  --raio-m: 20px;
+  --raio-g: 32px;
+  --sombra: 0 18px 40px -18px rgba(176, 20, 94, .45);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  margin: 0;
+  font-family: var(--fonte-texto);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--vinho);
+  background: var(--rosa-nevoa);
+}
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { font-family: var(--fonte-titulo); line-height: 1.12; margin: 0; color: var(--vinho); }
+p { margin: 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+a { color: inherit; }
+
+.container { width: min(1120px, 100% - 40px); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.pular {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  background: var(--vinho); color: var(--branco); padding: 10px 16px; border-radius: var(--raio-p);
+}
+.pular:focus { top: 12px; }
+
+:focus-visible { outline: 3px solid var(--vinho); outline-offset: 3px; }
+
+/* ---------- Botões ---------- */
+.botao {
+  display: inline-flex; align-items: center; justify-content: center;
+  font: 700 1rem/1 var(--fonte-texto);
+  padding: 16px 26px; border-radius: 999px; border: 2px solid transparent;
+  text-decoration: none; cursor: pointer;
+  transition: background-color .2s, color .2s, border-color .2s, transform .15s;
+}
+.botao:active { transform: translateY(1px); }
+.botao--principal { background: var(--rosa-choque); color: var(--branco); }
+.botao--principal:hover { background: #D61F77; }
+.botao--contorno { border-color: var(--vinho); color: var(--vinho); background: transparent; }
+.botao--contorno:hover { background: var(--vinho); color: var(--branco); }
+.botao--texto { background: transparent; color: var(--branco); text-decoration: underline; padding-inline: 12px; }
+.botao--pequeno { padding: 11px 18px; font-size: .9375rem; }
+.botao--claro { background: var(--rosa-claro); color: var(--vinho); }
+.botao--claro:hover { background: var(--rosa-medio); }
+.botao[disabled] { opacity: .6; cursor: progress; }
+
+/* ---------- Topo ---------- */
+.topo {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 240, 246, .92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rosa-claro);
+}
+.topo__linha { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
+.marca { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+.marca__selo {
+  width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--rosa-choque); color: var(--branco);
+  font: 700 1.4rem/1 var(--fonte-titulo);
+}
+.marca__nome { font: 700 1.25rem/1 var(--fonte-titulo); }
+.menu { display: flex; gap: 6px; }
+.menu a { text-decoration: none; font-weight: 500; padding: 10px 14px; border-radius: 999px; }
+.menu a:hover { background: var(--rosa-claro); }
+
+/* ---------- Hero ---------- */
+.hero { padding: 56px 0 72px; overflow: hidden; }
+.hero__grade { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.hero h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: -.02em; max-width: 14ch; }
+.hero__texto p { margin-top: 20px; font-size: 1.2rem; max-width: 44ch; color: var(--vinho-suave); }
+.hero__acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero__arco {
+  justify-self: center; width: min(100%, 400px);
+  border-radius: 999px 999px var(--raio-g) var(--raio-g);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  border: 8px solid var(--branco);
+  background: var(--rosa-claro);
+}
+.hero__arco img { width: 100%; }
+
+/* ---------- Faixa ---------- */
+.faixa { background: var(--vinho); color: var(--rosa-nevoa); }
+.faixa__grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 20px 0; }
+.faixa p { display: flex; flex-direction: column; font-size: .95rem; }
+.faixa strong { color: var(--rosa-medio); font-size: 1.05rem; }
+
+/* ---------- Seções ---------- */
+.secao { padding: 88px 0; }
+.secao--rosa { background: var(--rosa-claro); }
+.secao__cab { max-width: 60ch; margin-bottom: 40px; }
+.secao h2, .salao h2 { font-size: clamp(2rem, 4.5vw, 3rem); letter-spacing: -.01em; }
+.secao__cab p { margin-top: 12px; color: var(--vinho-suave); }
+
+/* ---------- Serviços ---------- */
+.servicos { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
+.servico {
+  display: flex; flex-direction: column;
+  background: var(--branco); border-radius: var(--raio-m);
+  overflow: hidden; box-shadow: var(--sombra);
+}
+.servico__img { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; }
+.servico__corpo { display: flex; flex-direction: column; flex: 1; padding: 20px 20px 22px; gap: 8px; }
+.servico h3 { font-size: 1.35rem; }
+.servico__desc { color: var(--vinho-suave); font-size: .97rem; flex: 1; }
+.servico__rodape { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
+.servico__preco { font: 700 1.6rem/1 var(--fonte-titulo); color: var(--rosa-choque); }
+.servico__duracao { display: block; font: 500 .85rem/1.2 var(--fonte-texto); color: var(--vinho-suave); margin-top: 4px; }
+
+/* ---------- O salão ---------- */
+.salao { display: grid; grid-template-columns: 1fr 1.4fr; gap: 48px; align-items: start; }
+.salao__lista { display: grid; gap: 28px; }
+.salao__lista li { padding-left: 20px; border-left: 4px solid var(--rosa-choque); }
+.salao__lista h3 { font-size: 1.35rem; margin-bottom: 6px; }
+.salao__lista p { color: var(--vinho-suave); }
+
+/* ---------- Agendar ---------- */
+.agendar {
+  padding: 96px 0;
+  color: var(--branco);
+  background:
+    radial-gradient(900px 500px at 90% -10%, rgba(255, 143, 192, .55), transparent 60%),
+    linear-gradient(160deg, #F0338D 0%, #C2185B 100%);
+}
+.agendar h2 { color: var(--branco); font-size: clamp(2rem, 4.5vw, 3.25rem); }
+.agendar__grade { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+.agendar__intro p { margin-top: 16px; max-width: 38ch; color: #FFE4EF; }
+.resumo {
+  margin-top: 28px; padding: 18px 20px; border-radius: var(--raio-m);
+  background: rgba(255, 255, 255, .16); border: 1px solid rgba(255, 255, 255, .35);
+  display: grid; gap: 2px;
+}
+.resumo__rotulo { font-size: .85rem; color: #FFE4EF; }
+.resumo strong { font: 700 1.4rem/1.2 var(--fonte-titulo); }
+
+.form {
+  background: var(--branco); color: var(--vinho);
+  border-radius: var(--raio-g); padding: 32px;
+  display: grid; gap: 18px;
+  box-shadow: 0 30px 60px -30px rgba(74, 15, 46, .7);
+}
+.campo { display: grid; gap: 6px; }
+.campo-duplo { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form label { font-weight: 700; font-size: .95rem; }
+.opcional { font-weight: 400; color: var(--vinho-suave); }
+.form input, .form select, .form textarea, .busca input {
+  width: 100%; font: inherit; color: var(--vinho);
+  padding: 14px 16px; border-radius: var(--raio-p);
+  border: 2px solid var(--rosa-claro); background: var(--rosa-nevoa);
+  transition: border-color .2s, background-color .2s;
+}
+.form textarea { resize: vertical; min-height: 84px; }
+.form input:focus, .form select:focus, .form textarea:focus, .busca input:focus {
+  outline: none; border-color: var(--rosa-choque); background: var(--branco);
+  box-shadow: 0 0 0 4px rgba(240, 51, 141, .18);
+}
+.form input[readonly] { background: #F6E3EC; color: var(--vinho-suave); }
+.campo.invalido input, .campo.invalido select { border-color: var(--erro); }
+.erro { color: var(--erro); font-size: .875rem; min-height: 0; }
+.erro:empty { display: none; }
+.form__acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+.form .botao--texto { color: var(--vinho-suave); }
+
+.aviso { padding: 12px 16px; border-radius: var(--raio-p); font-weight: 500; }
+.aviso[hidden] { display: none; }
+.aviso--ok { background: #E3F6EC; color: var(--sucesso); }
+.aviso--erro { background: #FCE4EA; color: var(--erro); }
+
+/* modo edição */
+.agendar.editando { background: linear-gradient(160deg, #7A3A5C 0%, #4A0F2E 100%); }
+
+/* ---------- Meus agendamentos ---------- */
+.busca { display: flex; flex-wrap: wrap; gap: 12px; max-width: 560px; }
+.busca input { flex: 1 1 220px; background: var(--branco); }
+.meus .aviso { margin-top: 16px; max-width: 560px; }
+.lista-ag { display: grid; gap: 16px; margin-top: 32px; }
+.ag {
+  display: grid; grid-template-columns: 76px 1fr auto; gap: 20px; align-items: center;
+  background: var(--branco); border-radius: var(--raio-m); padding: 18px 22px;
+  box-shadow: var(--sombra);
+}
+.ag__data {
+  background: var(--rosa-claro); border-radius: var(--raio-p);
+  text-align: center; padding: 10px 0; line-height: 1.1;
+}
+.ag__dia { display: block; font: 700 1.9rem/1 var(--fonte-titulo); color: var(--rosa-choque); }
+.ag__mes { font-size: .85rem; font-weight: 700; }
+.ag h3 { font-size: 1.25rem; }
+.ag p { color: var(--vinho-suave); font-size: .97rem; }
+.ag__acoes { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.botao--perigo { background: transparent; border-color: var(--erro); color: var(--erro); }
+.botao--perigo:hover { background: var(--erro); color: var(--branco); }
+
+/* ---------- Rodapé ---------- */
+.rodape { background: var(--vinho); color: var(--rosa-claro); padding: 40px 0; font-size: .95rem; }
+.rodape__linha { display: grid; gap: 6px; }
+.rodape__marca { font: 700 1.5rem/1.2 var(--fonte-titulo); color: var(--branco); }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+  .hero__grade, .agendar__grade, .salao { grid-template-columns: 1fr; }
+  .hero { padding-top: 32px; }
+  .hero__arco { order: -1; width: min(70%, 300px); }
+  .faixa__grade { grid-template-columns: 1fr; gap: 10px; }
+  .secao { padding: 64px 0; }
+  .agendar { padding: 64px 0; }
+}
+@media (max-width: 640px) {
+  .menu a:nth-child(2) { display: none; }
+  .menu a { padding: 8px 10px; font-size: .95rem; }
+  .marca__nome { font-size: 1.05rem; }
+  .campo-duplo { grid-template-columns: 1fr; }
+  .form { padding: 22px; }
+  .ag { grid-template-columns: 64px 1fr; }
+  .ag__acoes { grid-column: 1 / -1; justify-content: flex-start; }
+}
+@media (max-width: 420px) {
+  .menu a:nth-child(3) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

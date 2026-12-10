@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cabeleireira Leila | Salão de beleza</title>
+  <meta name="description" content="Corte, coloração, escova, alisamento, unhas, sobrancelha e maquiagem. Agende seu horário online na Cabeleireira Leila.">
+  <meta name="theme-color" content="#F0338D">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#agendar">Ir para o agendamento</a>
+
+  <header class="topo">
+    <div class="container topo__linha">
+      <a class="marca" href="#inicio" aria-label="Cabeleireira Leila, início">
+        <span class="marca__selo" aria-hidden="true">L</span>
+        <span class="marca__nome">Cabeleireira Leila</span>
+      </a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#salao">O salão</a>
+        <a href="#agendar">Agendar</a>
+        <a href="#meus-agendamentos">Meus horários</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <h1>Seu cabelo do jeito que você imaginou.</h1>
+          <p>Corte, cor, escova, unhas e sobrancelha com hora marcada e atendimento sem pressa.</p>
+          <div class="hero__acoes">
+            <a class="botao botao--principal" href="#agendar">Agendar horário</a>
+            <a class="botao botao--contorno" href="#servicos">Ver serviços e preços</a>
+          </div>
+        </div>
+        <div class="hero__arco">
+          <img src="assets/img/cabeleleiros.jpeg" alt="Ilustração de uma mulher de cabelo longo e escuro, com vestido rosa" width="400" height="500">
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA DE INFORMAÇÕES -->
+    <section class="faixa" aria-label="Informações do salão">
+      <div class="container faixa__grade">
+        <p><strong>Segunda a sábado</strong> das 9h às 19h</p>
+        <p><strong>Rua das Flores, 123</strong> Centro</p>
+        <p><strong>WhatsApp</strong> (11) 99999-9999</p>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="secao" id="servicos">
+      <div class="container">
+        <header class="secao__cab">
+          <h2>Serviços e preços</h2>
+          <p>Escolha o procedimento e já deixe o horário reservado.</p>
+        </header>
+        <div class="servicos" id="lista-servicos" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- O SALÃO -->
+    <section class="secao secao--rosa" id="salao">
+      <div class="container salao">
+        <h2>Um espaço para você relaxar</h2>
+        <ul class="salao__lista">
+          <li>
+            <h3>Atendimento individual</h3>
+            <p>Cada cliente chega com uma ideia. A Leila ouve primeiro e só depois escolhe a técnica.</p>
+          </li>
+          <li>
+            <h3>Hora marcada</h3>
+            <p>Você escolhe o dia e o horário no site. Se precisar mudar, altera sem ligar para ninguém.</p>
+          </li>
+          <li>
+            <h3>Produtos profissionais</h3>
+            <p>Linhas de cuidado e coloração indicadas para o seu tipo de fio.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- AGENDAR -->
+    <section class="agendar" id="agendar">
+      <div class="container agendar__grade">
+        <div class="agendar__intro">
+          <h2 id="titulo-form">Agende seu horário</h2>
+          <p id="texto-form">Preencha os dados e escolha o dia. Atendemos de segunda a sábado, em horários cheios das 9h às 18h.</p>
+          <div class="resumo" id="resumo" hidden>
+            <span class="resumo__rotulo">Serviço escolhido</span>
+            <strong id="resumo-nome"></strong>
+            <span id="resumo-preco"></span>
+          </div>
+        </div>
+
+        <form class="form" id="form-agendamento" novalidate>
+          <input type="hidden" id="agendamento-id">
+
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" maxlength="100" required>
+            <small class="erro" data-erro="nome"></small>
+          </div>
+
+          <div class="campo-duplo">
+            <div class="campo">
+              <label for="telefone">Telefone com DDD</label>
+              <input type="tel" id="telefone" name="telefone" inputmode="numeric" autocomplete="tel" placeholder="(11) 99999-9999" required>
+              <small class="erro" data-erro="telefone"></small>
+            </div>
+            <div class="campo">
+              <label for="email">E-mail <span class="opcional">(opcional)</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" maxlength="120">
+              <small class="erro" data-erro="email"></small>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="servico">Serviço</label>
+            <select id="servico" name="servico" required></select>
+            <small class="erro" data-erro="servico"></small>
+          </div>
+
+          <div class="campo-duplo">
+            <div class="campo">
+              <label for="data">Data</label>
+              <input type="date" id="data" name="data" required>
+              <small class="erro" data-erro="data"></small>
+            </div>
+            <div class="campo">
+              <label for="hora">Horário</label>
+              <select id="hora" name="hora" required disabled>
+                <option value="">Escolha a data primeiro</option>
+              </select>
+              <small class="erro" data-erro="hora"></small>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="observacoes">Observações <span class="opcional">(opcional)</span></label>
+            <textarea id="observacoes" name="observacoes" rows="3" maxlength="300" placeholder="Ex.: tenho cabelo longo, quero mudar a cor"></textarea>
+          </div>
+
+          <div class="form__acoes">
+            <button type="submit" class="botao botao--principal" id="btn-salvar">Confirmar agendamento</button>
+            <button type="button" class="botao botao--texto" id="btn-cancelar-edicao" hidden>Descartar alterações</button>
+          </div>
+          <p class="aviso" id="aviso" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- MEUS AGENDAMENTOS -->
+    <section class="secao" id="meus-agendamentos">
+      <div class="container meus">
+        <header class="secao__cab">
+          <h2>Meus horários</h2>
+          <p>Digite o telefone usado no agendamento para ver, alterar ou cancelar.</p>
+        </header>
+        <form class="busca" id="form-busca" novalidate>
+          <label class="sr" for="busca-telefone">Telefone</label>
+          <input type="tel" id="busca-telefone" inputmode="numeric" placeholder="(11) 99999-9999" autocomplete="tel">
+          <button type="submit" class="botao botao--principal">Buscar horários</button>
+        </form>
+        <p class="aviso" id="aviso-busca" role="status" aria-live="polite" hidden></p>
+        <ul class="lista-ag" id="lista-agendamentos"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__linha">
+      <p class="rodape__marca">Cabeleireira Leila</p>
+      <p>Rua das Flores, 123, Centro &middot; (11) 99999-9999</p>
+      <p>Grupo: Geusivan Ferreira, Carla Timóteo e João Lucas</p>
+      <p>&copy; <span id="ano"></span> Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Batom">
+<rect width="400" height="300" fill="#FBB6D4"/>
+<circle cx="60" cy="40" r="90" fill="#FFC2DD"/>
+<circle cx="350" cy="260" r="100" fill="#FFD6E8"/>
+<g transform="rotate(14 200 150)">
+<rect x="160" y="170" width="80" height="100" rx="12" fill="#4A0F2E"/>
+<rect x="166" y="130" width="68" height="46" rx="6" fill="#B0145E"/>
+<path d="M172 132 L172 70 Q172 48 200 40 L200 132Z" fill="#F0338D"/>
+<path d="M228 132 L228 70 Q228 55 200 40 L200 132Z" fill="#FF5FA8"/>
+<rect x="176" y="190" width="10" height="64" rx="5" fill="#fff" opacity=".25"/>
+</g>
+<g fill="#fff"><g transform="translate(95 90)"><path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z"/></g><g transform="translate(315 85) scale(.8)"><path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z"/></g><g transform="translate(85 235) scale(.6)"><path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z"/></g></g>
+</svg>

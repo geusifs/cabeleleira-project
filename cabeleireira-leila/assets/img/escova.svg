@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cabelo com ondas">
+<rect width="400" height="300" fill="#FFC2DD"/>
+<circle cx="60" cy="40" r="90" fill="#FFD6E8"/>
+<circle cx="360" cy="280" r="80" fill="#FFE4EF"/>
+<g fill="none" stroke-linecap="round">
+<path d="M90 -10 C 40 70, 150 110, 100 190 S 120 280, 100 320" stroke="#B0145E" stroke-width="16"/>
+<path d="M150 -10 C 100 70, 210 110, 160 190 S 180 280, 160 320" stroke="#F0338D" stroke-width="16"/>
+<path d="M210 -10 C 160 70, 270 110, 220 190 S 240 280, 220 320" stroke="#FF7FB5" stroke-width="16"/>
+<path d="M270 -10 C 220 70, 330 110, 280 190 S 300 280, 280 320" stroke="#fff" stroke-width="16"/>
+<path d="M330 -10 C 280 70, 390 110, 340 190 S 360 280, 340 320" stroke="#F0338D" stroke-width="16" opacity=".6"/>
+</g>
+<g fill="#fff"><g transform="translate(355 60)"><path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z"/></g><g transform="translate(30 240) scale(.7)"><path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z"/></g></g>
+</svg>
